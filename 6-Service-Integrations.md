@@ -1,5 +1,8 @@
 Description of the service integration with Integromat. Documentation of the different scenarios.  
 
+[Login Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#login-process)
+
+
 [x] Postgres
 [] Google Drive
 [] Google Gmail
@@ -8,7 +11,7 @@ Description of the service integration with Integromat. Documentation of the dif
 [] Dialogflow
 [] Website (Angular.js)
 
-## Login Process
+## Login Scenario
 The login process serves as the starting point as soon as a customer opens and initiates logins on the web interface. This scenario checks the login credentials of the user and ensures that there is only one running order process instance at a time. The Integromat scenario checks if there are any active orders available if yes the process identification (Business Key) is returned. Otherwise, a new order is created, a Camunda process is started and the new process identification (Business Key) is returned.
 
 ![](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Login.png)
