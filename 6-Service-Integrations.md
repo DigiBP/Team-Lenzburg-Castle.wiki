@@ -5,12 +5,19 @@ Description of the service integration with Integromat. Documentation of the dif
 [Prescription Creation Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#prescription-creation-scenario)
 
 [x] Postgres
+
 [x] Google Drive
+
 [] Google Gmail
+
 [x] PDF Monkey
+
 [] Qr-Code
+
 [] Dialogflow
+
 [] Website (Angular.js)
+
 
 ## Login Scenario
 The login process serves as the starting point as soon as a customer opens and initiates logins on the web interface. This scenario checks the login credentials of the user and ensures that there is only one running order process instance at a time. The Integromat scenario checks if there are any active orders available if yes the process identification (Business Key) is returned. Otherwise, a new order is created, a Camunda process is started and the new process identification (Business Key) is returned.
