@@ -1,12 +1,12 @@
 Description of the service integration with Integromat. Documentation of the different scenarios.  
 
 [Login Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#login-process)
-
+[Prescription Creation Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#prescription-creation-scenario)
 
 [x] Postgres
-[] Google Drive
+[x] Google Drive
 [] Google Gmail
-[] PDF Monkey
+[x] PDF Monkey
 [] Qr-Code
 [] Dialogflow
 [] Website (Angular.js)
@@ -31,6 +31,19 @@ When the user is logged in and there is now current order instance available the
 As soon as the process identification (Business Key) of the existing or from the newly created process is created or collected, the key is returned. With the business key the web application can interact with the Camunda workflow engine directly.
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Login_Webhook.png" width="300">
+
+## Prescription Creation Scenario
+Within the prescription creation scenario, the information entered for the prescription is passed to PDF Monkey and a PDF document is created. Finally, the document is stored on the on Google Drive.
+
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Prescription.png" width="300">
+
+After the information of the prescription in scope is retrieved from the database. The information is passed to the PDF Monkey API. A customized template of the prescription is filled with the prescription data is populated and the URL to the created PDF is returned.
+
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Prescription_PDFMonkey.png" width="300">
+
+The 
+
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Prescription_GoogleDrive.png" width="300">
 
 
 
