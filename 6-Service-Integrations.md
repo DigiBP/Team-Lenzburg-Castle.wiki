@@ -1,6 +1,7 @@
 Description of the service integration with Integromat. Documentation of the different scenarios.  
 
 [Login Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#login-process)
+
 [Prescription Creation Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#prescription-creation-scenario)
 
 [x] Postgres
@@ -35,13 +36,13 @@ As soon as the process identification (Business Key) of the existing or from the
 ## Prescription Creation Scenario
 Within the prescription creation scenario, the information entered for the prescription is passed to PDF Monkey and a PDF document is created. Finally, the document is stored on the on Google Drive.
 
-<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Prescription.png" width="300">
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Prescription.png">
 
 After the information of the prescription in scope is retrieved from the database. The information is passed to the PDF Monkey API. A customized template of the prescription is filled with the prescription data is populated and the URL to the created PDF is returned.
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Prescription_PDFMonkey.png" width="300">
 
-The 
+The PDF is downloaded via HTTP and passed to the Google Drive API. The prescription is stored in the respective folder.
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Prescription_GoogleDrive.png" width="300">
 
