@@ -22,7 +22,8 @@ When the user is logged in and there is now current order instance available the
 ![](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Login_HTTP.png | width=300)
 
 As soon as the process identification (Business Key) of the existing or from the newly created process is created or collected, the key is returned. With the business key the web application can interact with the Camunda workflow engine directly.
-![](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Login_Webhook.png {width=200px})
+![](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Login_Webhook.png)
+
 
 
 Beispiel: https://github.com/DigiBP/DigiBP_Grottino/wiki/8.2-Service-Integration-(Camunda)  
