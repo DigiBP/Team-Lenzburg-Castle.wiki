@@ -1,5 +1,3 @@
-# TO BE Process 
-
 ## Overview of the main process 
 
 The to be-Process digitizes this process as far as possible and automates certain steps. The new process will consider the pain points and improvement suggestions mentioned before and address all of them. The process begins at a consultation and diagnosis between patient and doctor. The consultation can take place physically at the doctor’s office or remote through a phone or video call. The doctor will document the outcomes of the consultation directly in the EPD (Electronic Patient Dossier). If a medication is prescribed the doctor will also add a digitally signed prescription into the EPD.  
