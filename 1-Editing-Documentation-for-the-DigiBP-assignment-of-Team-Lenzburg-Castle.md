@@ -1,3 +1,5 @@
+## Introduction
+
 In this assignment the team tackles the challenge to digitize part of the medication prescription process. The focus lies on the moment a prescription is created by a doctor until the moment patients receive their medication and the bill is sent to the patient’s health insurance provider. Users of this process are:  
 
 * patients in post hospitalisation which are released from the hospital with a medication prescription  
