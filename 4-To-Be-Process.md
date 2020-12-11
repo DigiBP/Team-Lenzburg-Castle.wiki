@@ -10,9 +10,6 @@ The next step for the patient is to acquire the medication. For this task the pa
 
 In addition to the described case, patients also have the possibility to order medication at home, even those which need a prescription, since a verified digital prescription is available. The generated QR-Code can also be used to get medication from automated self-service stations which operate outside of the pharmacy’s opening hours. In those cases, the EPD will be updated as well, as soon an order is fulfilled. 
 
-## Ordering medication based on symptoms 
+### Ordering medication based on symptoms 
 
-The developed application / web interface and the process flow also allow the patient to get a suggestion for medication based on symptoms. To initialize this, the patient can choose the corresponding option in the application / web interface. The patient can then describe the symptoms (or choose from a list?) and after doing so, medications are suggested. The patient can then proceed as described above to receive the medication. If a medication needs a prescription, the patient can contact the doctor and start a consultation (in presence or remote). The process then continues as described above.  
-
------ Graphic
-
+The developed application / web interface and the process flow also allow the patient to get a suggestion for medication based on symptoms. To initialize this, the patient can choose the corresponding option in the application / web interface. The patient can then describe the symptoms (or choose from a list?) and after doing so, medications are suggested. The patient can then proceed as described above to receive the medication. If a medication needs a prescription, the patient can contact the doctor and start a consultation (in presence or remote). The process then continues as described above. 
