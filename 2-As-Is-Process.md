@@ -1,6 +1,6 @@
 ## Overview of the process
 
-The following figure illustrates the as is process. 
+The following figure illustrates the As Is Process. 
 
 ![BPMN Model of the As Is Process](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/AsIs_Update_2020_12_11.png)
 
