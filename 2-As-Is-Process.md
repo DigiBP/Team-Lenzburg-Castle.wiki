@@ -4,6 +4,6 @@ The process begins at a consultation between patient and doctor. The doctor will
 
 The following figure illustrates the as is process. 
 
-
+![BPMN Model of the As Is Process](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/AsIs_Update_2020_12_11.png)
 
 
