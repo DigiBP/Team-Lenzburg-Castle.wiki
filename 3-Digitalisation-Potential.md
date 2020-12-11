@@ -16,3 +16,18 @@ In the following crucial process steps, the identified pain points as well as po
 **Improvement suggestion**:
 * By storing the information digitally and in a centralized database which is accessible to all the involved health professionals, these problems could be solved. A centralized service like the Electronic Patient Dossier (EPD) in Switzerland can be used for this. Patients still retain control over their own health information.  
 * By creating the document digitally in the first place, it is less prone to mistakes due to illegibility and confusion.  
+
+
+**Process step**: 
+* Receive product request from customer
+* Check if medication prescription is necessary
+* Validate customer's prescription
+
+**Paint point**:
+* The patient has to physically visit or at least call a pharmacy to check if the prescribed medication is in stock. If not, the patient has to check in with other pharmacies or set up an order and wait.  
+* The pharmacy has to validate the prescription to prevent drug abuse. The pharmacy has no overview of previous prescriptions and all the medication a patient is taking.
+
+**Improvement suggestion**:
+* By deploying an automated service which can utilize the information in the prescription as well as storage/stock data from pharmacies, the patient would immediately have an overview where the prescribed medication is available.  
+* Having a digitized and validated prescription available simplifies the validation process. The prescription information could be stored in a QR-Code which can be shown to a pharmacist or even a medication issuing service which operates outside of the pharmacy’s opening hours. 
+* With the patient’s permission the pharmacy can check the patient’s medical history and check for drug intolerances or medication which should not be taken in combination.  
