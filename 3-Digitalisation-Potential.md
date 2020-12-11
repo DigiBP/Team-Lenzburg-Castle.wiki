@@ -3,7 +3,6 @@
 In the following crucial process steps, the identified pain points as well as possible improvement suggestions are listed. Digitalisation of these process steps can address many of the associated pain points. 
 
 ***
-
 **Process step**: 
 * Record anamnesis
 * Create record / Update patient dossier 
@@ -20,7 +19,6 @@ In the following crucial process steps, the identified pain points as well as po
 * By creating the document digitally in the first place, it is less prone to mistakes due to illegibility and confusion.  
 
 ***
-
 **Process step**: 
 * Receive product request from customer
 * Check if medication prescription is necessary
@@ -36,3 +34,13 @@ In the following crucial process steps, the identified pain points as well as po
 * With the patient’s permission the pharmacy can check the patient’s medical history and check for drug intolerances or medication which should not be taken in combination.  
 
 ***
+**Process step**: 
+* Pay invoice for medical treatment
+* Pay invoice for medication and get receipt
+* Send invoice/receipt to health insurance provider
+
+**Paint point**:
+* After a treatment, patients usually receive physical documents with a bill and information about the treatment. These documents must be sent to the health insurance provider manually by the patient/insurer so that they can be processed, and the costs can be settled if covered by the insurance/the chosen policy. This requires extra efforts on all sides and therefore also heightens costs. 
+
+**Improvement suggestion**:
+* The billing process between patient/insurer, doctor and the health insurance provider (HIP) can be facilitated by digitizing these documents and processes so that these documents are transferred automatically and between the different parties.  
