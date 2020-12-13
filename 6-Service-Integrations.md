@@ -70,10 +70,17 @@ Through a custom coded fulfillment in DIalogflow, this Integromat scenario is tr
 
 ## Generate Barcode and Send to Customer Scenario
 
-In the Integromat scenario shoown below, a barcode with all order information is generated, uploaded to google drive and then sent to the customer via E-Mail:
+In the Integromat scenario shown below, a barcode with all order information is generated, uploaded to google drive and then sent to the customer via E-Mail:
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/barcode-scenario.PNG" width="1000">
 
+In a first step, based on the passed order_id, the corresponding order data is selected from the order table and then saved in the form of a barcode as shown below in the barcode task:
+
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/barcode-task.PNG" width="300">
+
+After it has been uploaded to the cloud of the digital pharmacy and saved with the corresponding order id, it is then sent out to the customer by utilizing a gmail task with custom styled content to keep the customers happy and enable a convenient pick-up of the order:
+
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/gmail-task-barcode-scenario.PNG" width="400">
 
 
 -------------
