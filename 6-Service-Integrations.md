@@ -4,7 +4,9 @@ Description of the service integration with Integromat. Documentation of the dif
 
 [Prescription Creation Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#prescription-creation-scenario)
 
-[Dialogflow and DMN Integration](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#dialogflow-and-dmn-integration)
+[Dialogflow and DMN Integration Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#dialogflow-and-dmn-integration-scenario)
+
+[Generate Barcode and Send to Customer Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#generate-barcode-and-send-to-customer-scenario)
 
 [x] Postgres
 
@@ -55,7 +57,7 @@ The PDF is downloaded via HTTP and passed to the Google Drive API. The prescript
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Prescription_GoogleDrive.png" width="300">
 
-## Dialogflow and DMN Integration
+## Dialogflow and DMN Integration Scenario
 
 The following scenario gets the symptom and detail variables from dialogflow, passes them to the DMN for evaluation and afterwards updates the order table and sends back a response with the product name to display this product suggestion in the chat to the customer:
 
@@ -64,6 +66,13 @@ The following scenario gets the symptom and detail variables from dialogflow, pa
 Through a custom coded fulfillment in DIalogflow, this Integromat scenario is triggered and the two variables gathered by the chatbot are passed to the workflow. With the http task below, a call to the DMN "getProductforSymptom" (which is deployed on Heroku) is triggered and a decision for a product is made based on the symptoms and details defined by the customer in conversation with the chatbot:
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/dmn-fulfillment.PNG" width="300">
+
+
+## Generate Barcode and Send to Customer Scenario
+
+In the Integromat scenario shoown below, a barcode with all order information is generated and send to the customer via email:
+
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/barcode-scenario.PNG" width="300">
 
 
 
