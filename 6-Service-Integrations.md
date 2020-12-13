@@ -80,7 +80,7 @@ In a first step, based on the passed order_id, the corresponding order data is s
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/barcode-task.PNG" width="300">
 
-After it has been uploaded to the cloud of the digital pharmacy and saved with the corresponding order id, it is then sent out to the customer by utilizing a gmail task with custom styled content to keep the customers happy and enable a convenient pick-up of the order:
+After it has been uploaded to the cloud of the digital pharmacy as a png-file and saved with the corresponding order id, it is then sent out to the customer by utilizing a gmail task with custom styled content to keep the customers happy and enable a convenient pick-up of the order:
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/gmail-task-barcode-scenario.png" width="600">
 
