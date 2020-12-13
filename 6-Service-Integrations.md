@@ -53,6 +53,12 @@ The PDF is downloaded via HTTP and passed to the Google Drive API. The prescript
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Prescription_GoogleDrive.png" width="300">
 
+## Dialogflow / Chatbot and DMN Integration
+
+The following scenario gets the symptom and detail variables from teh chatbot, passes them to the DMN for evaluation and afterwards updates the order table as well as sends back a response with the Product name which then will be displayed in the chatbot to the customer:
+
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Chatbot-to-DMN-and-back.png" width="300">
+
 
 
 Beispiel: https://github.com/DigiBP/DigiBP_Grottino/wiki/8.2-Service-Integration-(Camunda)  
