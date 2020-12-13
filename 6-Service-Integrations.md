@@ -4,7 +4,7 @@ Description of the service integration with Integromat. Documentation of the dif
 
 [Prescription Creation Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#prescription-creation-scenario)
 
-[Dialogflow / Chatbot and DMN Integration](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#Dialogflow-/-Chatbot-and-DMN-Integration)
+[Dialogflow and DMN Integration](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#dialogflow-and-dmn-integration)
 
 [x] Postgres
 
@@ -55,11 +55,12 @@ The PDF is downloaded via HTTP and passed to the Google Drive API. The prescript
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Integromat_Prescription_GoogleDrive.png" width="300">
 
-## Dialogflow / Chatbot and DMN Integration
+## Dialogflow and DMN Integration
 
 The following scenario gets the symptom and detail variables from dialogflow, passes them to the DMN for evaluation and afterwards updates the order table and sends back a response with the product name to display this product suggestion in the chat to the customer:
 
-<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Chatbot-to-DMN-and-back.PNG" width="300">
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Chatbot-to-DMN-and-back.PNG" width="600">
+
 
 
 
