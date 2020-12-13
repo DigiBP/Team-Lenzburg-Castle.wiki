@@ -8,17 +8,19 @@ Description of the service integration with Integromat. Documentation of the dif
 
 [Generate Barcode and Send to Customer Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#generate-barcode-and-send-to-customer-scenario)
 
+----------------
+
 [x] Postgres
 
 [x] Google Drive
 
-[] Google Gmail
+[x] Google Gmail
 
 [x] PDF Monkey
 
-[] Qr-Code
+[x] Qr-Code
 
-[] Dialogflow
+[x] Dialogflow
 
 [] Website (Angular.js)
 
@@ -80,7 +82,7 @@ In a first step, based on the passed order_id, the corresponding order data is s
 
 After it has been uploaded to the cloud of the digital pharmacy and saved with the corresponding order id, it is then sent out to the customer by utilizing a gmail task with custom styled content to keep the customers happy and enable a convenient pick-up of the order:
 
-<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/gmail-task-barcode-scenario.png" width="400">
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/gmail-task-barcode-scenario.png" width="500">
 
 
 -------------
