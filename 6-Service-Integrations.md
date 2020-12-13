@@ -61,7 +61,13 @@ The following scenario gets the symptom and detail variables from dialogflow, pa
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Chatbot-to-DMN-and-back.PNG" width="1000">
 
+Through a custom coded fulfillment in DIalogflow, this Integromat scenario is triggered and the two variables gathered by the chatbot are passed to the workflow. With the http task below, a call to the DMN "getProductforSymptom" (which is deployed on Heroku) is triggered and a decision for a product is made based on the symptoms and details defined by the customer in conversation with the chatbot:
 
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/dmn-fulfillment.PNG" width="300">
+
+
+
+-------------
 
 
 Beispiel: https://github.com/DigiBP/DigiBP_Grottino/wiki/8.2-Service-Integration-(Camunda)  
