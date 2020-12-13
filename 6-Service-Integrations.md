@@ -4,6 +4,8 @@ Description of the service integration with Integromat. Documentation of the dif
 
 [Prescription Creation Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#prescription-creation-scenario)
 
+[Dialogflow / Chatbot and DMN Integration](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#Dialogflow-/-Chatbot-and-DMN-Integration)
+
 [x] Postgres
 
 [x] Google Drive
