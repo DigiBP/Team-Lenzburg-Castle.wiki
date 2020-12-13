@@ -44,6 +44,10 @@ The result is a product recommendation and the Dialogflow is finished. The next 
 
 ## Fulfillment
 
+After all necessary information has been gathered by the chatbot, the parameters are sent to the Integromat scenario "Chatbot to DMN and back". The fulfillment is called "getProduct" and triggered as soon as the "detail" intent is finished:
+
+
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/dialogflow-fulfillment.png" width="700">
 
 
 
