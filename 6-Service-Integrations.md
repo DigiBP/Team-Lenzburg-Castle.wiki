@@ -59,7 +59,7 @@ The PDF is downloaded via HTTP and passed to the Google Drive API. The prescript
 
 The following scenario gets the symptom and detail variables from dialogflow, passes them to the DMN for evaluation and afterwards updates the order table and sends back a response with the product name to display this product suggestion in the chat to the customer:
 
-<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Chatbot-to-DMN-and-back.PNG" width="600">
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Chatbot-to-DMN-and-back.PNG" width="1000">
 
 
 
