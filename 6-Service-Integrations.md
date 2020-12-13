@@ -70,7 +70,7 @@ Through a custom coded fulfillment in DIalogflow, this Integromat scenario is tr
 
 ## Generate Barcode and Send to Customer Scenario
 
-In the Integromat scenario shoown below, a barcode with all order information is generated and send to the customer via email:
+In the Integromat scenario shoown below, a barcode with all order information is generated, uploaded to google drive and then sent to the customer via E-Mail:
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/barcode-scenario.PNG" width="1000">
 
