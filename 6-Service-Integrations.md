@@ -72,7 +72,7 @@ Through a custom coded fulfillment in DIalogflow, this Integromat scenario is tr
 
 In the Integromat scenario shoown below, a barcode with all order information is generated and send to the customer via email:
 
-<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/barcode-scenario.PNG" width="300">
+<img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/barcode-scenario.PNG" width="1000">
 
 
 
