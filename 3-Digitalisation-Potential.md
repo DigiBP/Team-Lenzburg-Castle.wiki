@@ -30,8 +30,8 @@ In the following crucial process steps, the identified pain points as well as po
 
 **Improvement suggestion**:
 * By deploying an automated service which can utilize the information in the prescription as well as storage/stock data from pharmacies, the patient would immediately have an overview where the prescribed medication is available.  
-* Having a digitized and validated prescription available simplifies the validation process. The prescription information could be stored in a QR-Code which can be shown to a pharmacist or even a medication issuing service which operates outside of the pharmacy’s opening hours. 
-* With the patient’s permission the pharmacy can check the patient’s medical history and check for drug intolerances or medication which should not be taken in combination.  
+* Having a digitized and validated prescription available simplifies the validation process. The prescription information could be stored in a QR-Code which can be shown to a pharmacist or even an automated medication issuing service which operates outside of the pharmacy’s opening hours. 
+* With the patient’s permission the pharmacy can check the patient’s medical history and check for drug intolerances or medication which should not be taken in combination. Medication compatibility could also be checked by an automated service, which would inform doctor an patient about detected incompatibilities.
 
 ***
 **Process step**: 
