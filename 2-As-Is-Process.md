@@ -1,6 +1,6 @@
 ## Overview of the process
 
-The following figure illustrates the As Is Process. 
+The following figure illustrates the As Is Process. In this case tasks are shown as generic tasks since it is very dependent on the specific situation (e.g. doctor's office or pharmacy) if a certain task - for example the creation of an invoice - is a manual or a service task.
 
 ![BPMN Model of the As Is Process](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/AsIs_Update_2020_12_11.png)
 
