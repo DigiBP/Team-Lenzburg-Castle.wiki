@@ -2,7 +2,7 @@
 
 The following figure illustrates the As Is Process. In this case tasks are shown as generic tasks since it is very dependent on the specific situation (e.g. doctor's office or pharmacy) if a certain task - for example the creation of an invoice - is a manual or a service task.
 
-![BPMN Model of the As Is Process](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/AsIs_Update_2020_12_11.png)
+![BPMN Model of the As Is Process](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/AsIs_Update_2020_12_14_without%20customer.png)
 
 The start of the process is triggered by the patient. When the patient feels in need of a treatment he or she can call the doctor and set up an appointment. When the patient arrives at the appointment the consultation with the doctor begins. The anamnesis is recorded and a diagnosis is made. The doctor will document the outcomes of the documentation in a digital or paper based information system. The treatment is all documented in a paper based record which is given to the patient. If a medication prescription is necessary the doctor will create one and give to the patient, too. Afterwards the doctor (or the assistant) will file an invoice for the treatment and mail it to the patient. If the invoice is paid within 14 days, the case is closed for the doctor. If the invoice is not paid within 14 days a reminder is sent to the patient. 
 
