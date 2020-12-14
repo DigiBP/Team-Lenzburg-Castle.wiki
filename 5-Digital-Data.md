@@ -14,5 +14,5 @@ The order database is used to store and retrieve information about a particular 
 **Prescription**: 
 This database acts as a substitute database of the Electronic Patient Dossier (EPD) which would be used in a real implementation. It contains information about the patient, symptoms as well as prescribed medication and it can be accessed by doctor and patient over the developed web interface. 
 
-**Product** 
+**Product**:  
 This database contains information about medication. It is used to check which products are in stock (theoretically also in which pharmacy) and to suggest medication based on symptoms.
