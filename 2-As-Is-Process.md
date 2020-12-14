@@ -8,4 +8,4 @@ The start of the process is triggered by the patient. When the patient feels in 
 
 If a medication is necessary for the treatment, the patient will visit a pharmacy and request a product. If a medication prescription is necessary for the requested product, the patient shows it to the pharmacist for validation. If the doctor's treatment description allows so, the pharmacist may suggest alternative products to the patient, for example generic options. The pharmacist will check the supply warehouse system to see if the requested medication is in stock. If the medication is in stock, the pharmacist will create an invoice accordingly. The patient pays the invoice and receives the medication and the receipt. 
 
-The patient pays the invoice for the doctor's medical treatment. Afterwards, the patient sends the invoice, as well as the invoice for the medication, via mail to the health insurance provider. 
+The patient pays the invoice for the doctor's medical treatment. Afterwards, the patient sends the treatment invoice, as well as the invoice for the medication, via mail to the health insurance provider. 
