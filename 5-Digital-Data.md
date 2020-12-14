@@ -1,6 +1,6 @@
 ## Overview of the databases in PostgreSQL
 
-The following databases are set up to provide and store the necessary data for the execution of the service.
+The following databases are set up to provide and store the necessary data for the execution of the service. The databases are created by using the  open source object-relational database system PostgreSQL and are attached to the cloud platform Heroku.
 
 **Customer**:
 This database contains personal information about the customer/patient as well as the patients login credentials to the Electronic Patient Dossier (EPD) - in our case the web interface which serves as a substitute. 
