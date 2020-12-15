@@ -2,7 +2,7 @@
 
 The following figure illustrates the To Be Process.
 
-![BPMN Model of the To Be Process](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/ToBe_2020_12_14.png)
+![BPMN Model of the To Be Process](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/ToBe_2020_12_15.png)
 
 The to be-Process digitizes the chosen process as far as possible and automates certain steps. The new process will consider the digitization possibilities mentioned before and address all of them. The process begins at a consultation and diagnosis between patient (customer) and doctor. The consultation can take place physically at the doctor’s office or remote through a phone or video call. The doctor will document the outcomes of the consultation directly into the EPD (Electronic Patient Dossier). If a medication is prescribed the doctor will also add a digitally signed prescription into the EPD.  
 
