@@ -8,22 +8,6 @@ Description of the service integration with Integromat. Documentation of the dif
 
 [Generate Barcode and Send to Customer Scenario](https://github.com/DigiBP/Team-Lenzburg-Castle/wiki/6-Service-Integrations#generate-barcode-and-send-to-customer-scenario)
 
-----------------
-
-[x] Postgres
-
-[x] Google Drive
-
-[x] Google Gmail
-
-[x] PDF Monkey
-
-[x] Qr-Code
-
-[x] Dialogflow
-
-[] Website (Angular.js)
-
 
 ## Login Scenario
 The login process serves as the starting point as soon as a customer opens and initiates logins on the web interface. This scenario checks the login credentials of the user and ensures that there is only one running order process instance at a time. The Integromat scenario checks if there are any active orders available if yes the process identification (Business Key) is returned. Otherwise, a new order is created, a Camunda process is started and the new process identification (Business Key) is returned.
@@ -83,9 +67,3 @@ In a first step, based on the passed order_id, the corresponding order data is s
 After it has been uploaded to the cloud of the digital pharmacy as a png-file and saved with the corresponding order id, it is then sent out to the customer by utilizing a gmail task with custom styled content to keep the customers happy and enable a convenient pick-up of the order:
 
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/gmail-task-barcode-scenario.png" width="600">
-
-
--------------
-
-
-Beispiel: https://github.com/DigiBP/DigiBP_Grottino/wiki/8.2-Service-Integration-(Camunda)  
