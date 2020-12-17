@@ -7,7 +7,7 @@ We web interface for the customers is realized with the Javascript framework [An
 
 The idea was to develop a slave application, which contains no process logic at all. The application exists out of a group of single-page apps which are called components in Angular. Angular provides a router, that manages the url routing to specific components. The components can be access by any route. 
 
-<img src="https://drive.google.com/file/d/1X0aJs5AEhXnXC3QZZE0dmVgD8hcfOuJA/view?usp=sharing">
+<img src="src/main/resources/images/Routes.png">
 <img src="https://drive.google.com/file/d/1gDi8PI3-Us73mKRnadZDvFeJqpdL8bHw/view?usp=sharing">
 <img src="https://drive.google.com/file/d/1_ZRHgDLn75b_LSv2DwZ8KpSuyRig1lYY/view?usp=sharing">
 
