@@ -15,3 +15,9 @@ In addition to the described case, patients also have the possibility to order m
 The also allows the patient to get a suggestion for medication based on symptoms. Instead of choosing an existing prescription the patient can interact with the application to the implemented chatbot and describe the existing symptoms. The application will then suggest medication based on these symptoms. After that, the patient can proceed as described above to receive the medication. If a medication needs a prescription, the patient can contact the doctor and start a consultation first. 
 
 ![DMN Table for medication suggestion based on symptoms. ](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/dmn_getProductforSymptom.png)
+
+### Diagnosis and creation of the medication prescription
+
+The workflow for the creation of the prescription is modeled in a second model. While the focus in the presentation is on the patient side, the creation of a medication prescription by the doctor is functionally implemented as well. If necessary for the treatment the doctor creates a prescription and stores it directly in the Electronic Patient Dossier. From there, the patient can receive and use it as described in the model above. 
+ 
+https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Diagnose_ToBe.png
