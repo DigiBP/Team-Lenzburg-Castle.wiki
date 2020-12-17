@@ -4,6 +4,7 @@ We web interface for the customers is realized with the Javascript framework [An
 <img src="https://www.gstatic.com/devrel-devsite/prod/veaa02889f0c07424beaa31d9bac1e874b6464e7ed7987fde4c94a59ace9487fa/firebase/images/lockup.png?dcb_=0.29748370159224535">
 <br>
 An Angular application is structured into components, which exists out of and HTML, CSS and a Javascript file. Angular can bind HTML elements to a Javascript variable, to change them dynamically. This makes Angular and other comparable frameworks like Vue.js and React powerful and highly interesting.
+
 <img src="https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/ComponentStruktur.png">
 
 Another important element of Angular are the services. Services are component independent. They can be used to offer general functions like REST connectors to all components or store data.
