@@ -6,6 +6,11 @@ We web interface for the customers is realized with the Javascript framework [An
 # The application
 
 The idea was to develop a slave application, which contains no process logic at all. The application exists out of a group of single-page apps which are called components in Angular. Angular provides a router, that manages the url routing to specific components. The components can be access by any route. 
+
+<img src="https://drive.google.com/file/d/1X0aJs5AEhXnXC3QZZE0dmVgD8hcfOuJA/view?usp=sharing">
+<img src="https://drive.google.com/file/d/1gDi8PI3-Us73mKRnadZDvFeJqpdL8bHw/view?usp=sharing">
+<img src="https://drive.google.com/file/d/1_ZRHgDLn75b_LSv2DwZ8KpSuyRig1lYY/view?usp=sharing">
+
 This mechanic made it possible, that the app doesn't need to have any process knowledge implemented. DigiPharm gets by the camunda REST Api the actual task. The task ID is the url route to the specific component. That means, each process task has its own single-page app. There is a wildcard route and component, which will be used if the task hasn't been implemented. It just shows the rendered form provided by Camunda. The only disadvantage at the moment is, that the this single-page app doesn't load any data to show it the user. It just collects data. There is not form validation like for the other components.
 
 By implementing the application as a slave, it is guaranteed, that the application has no different flow as the process is designed. The big advantage is, that process could change any time and the application still would work. Further investigate and testing showed, it would be even possible to make a more generic application, which would load data and show it to the user, like dropdown input fields.
