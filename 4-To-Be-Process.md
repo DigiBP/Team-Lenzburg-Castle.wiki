@@ -19,5 +19,5 @@ The also allows the patient to get a suggestion for medication based on symptoms
 ### Diagnosis and creation of the medication prescription
 
 The workflow for the creation of the prescription is modeled in a second model. While the focus in the presentation is on the patient side, the creation of a medication prescription by the doctor is functionally implemented as well. If necessary for the treatment the doctor creates a prescription and stores it directly in the Electronic Patient Dossier. From there, the patient can receive and use it as described in the model above. 
- 
-https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Diagnose_ToBe.png
+
+![Medication prescription creation workflow]( https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/Diagnose_ToBe.png)
