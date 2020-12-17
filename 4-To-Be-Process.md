@@ -12,4 +12,6 @@ In addition to the described case, patients also have the possibility to order m
 
 ### Ordering medication based on symptoms 
 
-The developed application / web interface and the process flow also allow the patient to get a suggestion for medication based on symptoms. To initialize this, the patient can choose the corresponding option in the application / web interface. The patient can then describe the symptoms (or choose from a list?) and after doing so, medications are suggested. The patient can then proceed as described above to receive the medication. If a medication needs a prescription, the patient can contact the doctor and start a consultation (in presence or remote). The process then continues as described above. 
+The also allows the patient to get a suggestion for medication based on symptoms. Instead of choosing an existing prescription the patient can interact with the application to the implemented chatbot and describe the existing symptoms. The application will then suggest medication based on these symptoms. After that, the patient can proceed as described above to receive the medication. If a medication needs a prescription, the patient can contact the doctor and start a consultation first. 
+
+![DMN Table for medication suggestion based on symptoms. ](https://github.com/DigiBP/Team-Lenzburg-Castle/blob/master/src/main/resources/images/dmn_getProductforSymptom.png)
