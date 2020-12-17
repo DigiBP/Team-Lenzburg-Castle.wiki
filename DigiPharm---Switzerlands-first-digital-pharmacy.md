@@ -1,0 +1,1 @@
+<img src="https://github.com/paedae93/DigiBP-Lenzburg/blob/master/src/assets/background.jpg">
